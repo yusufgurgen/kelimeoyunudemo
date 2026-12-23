@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Bilişim kelime oyunu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="images/robot-mutlu.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Bilişim kelime oyunu</h1>
+    <p id="balon" role="status">Merhaba! Ben Bit. Hazır mısın?</p>
+    <img id="robot" src="images/robot-mutlu.svg" alt="Robot Bit" width="120" height="130">
+  </header>
+
+  <!-- Bilgisayar ekranı -->
+  <section class="monitor">
+    <div class="ekran">
+
+      <div id="giris">
+        <h2>İpucunu oku, kelimeyi bul</h2>
+        <ul>
+          <li>15 soru var, süren 4 dakika. Kelimeler 4 harften 10 harfe uzar.</li>
+          <li>Her soru 10 puan. Aldığın her harf 2 puan düşürür.</li>
+          <li>Her yanlış tahmin 1 puan düşürür.</li>
+        </ul>
+        <button id="basla" class="ana">Oyuna başla</button>
+      </div>
+
+      <div id="oyun" hidden>
+        <div class="bilgi">
+          <span>Soru <b id="soruNo"></b></span>
+          <span>Süre <b id="sure"></b></span>
+          <span>Puan <b id="puan"></b></span>
+        </div>
+        <p id="ipucu"></p>
+        <div id="kutular"></div>
+        <p id="deger"></p>
+        <div class="dugmeler">
+          <button id="harfAl">Harf al</button>
+          <button id="pas">Pas geç</button>
+          <button id="cevapla" class="ana">Cevapla</button>
+        </div>
+      </div>
+
+      <div id="bitis" hidden>
+        <h2 id="sonucBaslik"></h2>
+        <p id="sonucPuan"></p>
+        <ol id="liste"></ol>
+        <button id="tekrar" class="ana">Tekrar oyna</button>
+      </div>
+
+    </div>
+    <div class="cene"><span>BİT 2000</span><i></i></div>
+  </section>
+  <div class="ayak"></div>
+
+  <section id="klavye" aria-label="Ekran klavyesi"></section>
+</main>
+
+
+<footer>
+  <div class="hakkinda">
+    <section>
+      <h2>Hakkımda</h2>
+      <p><b>Yusuf Gürgen</b>, 20241011267</p>
+      <p>İstanbul Nişantaşı Üniversitesi MYO, İnternet ve Ağ Teknolojileri Programı öğrencisiyim.</p>
+    </section>
+    <section>
+      <h2>Proje</h2>
+      <p>Bilişim terimlerini oyunla öğreten bir web sayfası.</p>
+    </section>
+    <section>
+      <h2>Kullandığım teknolojiler</h2>
+      <p>HTML5, CSS3, JavaScript, SVG çizim, mobil uyumlu tasarım, GitHub.</p>
+    </section>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
